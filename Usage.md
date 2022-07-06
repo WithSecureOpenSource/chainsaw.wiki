@@ -3,3 +3,5 @@
 # Searching
 
 # Hunting
+
+# Output Options
