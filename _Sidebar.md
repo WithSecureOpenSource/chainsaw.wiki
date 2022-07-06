@@ -2,7 +2,7 @@
 
 ## Overview
 
-- Why Chainsaw?
+- [Why Chainsaw?](https://github.com/countercept/chainsaw/wiki/Why-Chainsaw%3F)
 - How Does Chainsaw Work?
 - Sigma Support
 
