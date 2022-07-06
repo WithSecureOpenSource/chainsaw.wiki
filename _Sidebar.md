@@ -8,10 +8,10 @@
 
 ## Usage 
 
-- Quick Start 
-- Searching
-- Hunting
-- Output Options
+- [Quick Start](https://github.com/countercept/chainsaw/wiki/Usage#Quick-Start)
+- [Searching](https://github.com/countercept/chainsaw/wiki/Usage#Searching)
+- [Hunting](https://github.com/countercept/chainsaw/wiki/Usage#Hunting)
+- [Output Options](https://github.com/countercept/chainsaw/wiki/Usage#Output-Options)
 
 ## Chainsaw Rules
 
