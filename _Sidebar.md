@@ -2,15 +2,22 @@
 
 ## Overview
 
-- Why Chainsaw? 
-- Quick Start 
+- Why Chainsaw?
+- How Does Chainsaw Work?
+- Sigma Support
 
 ## Usage 
 
-### Searching
-### Hunting
+- Quick Start 
+- Searching
+- Hunting
+- Output Options
 
 ## Chainsaw Rules
+
+## Contributing
+
+- Supporting Additional Rules
 
 
 
