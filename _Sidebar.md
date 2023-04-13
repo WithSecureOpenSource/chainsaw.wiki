@@ -13,6 +13,10 @@
 - [Hunting](https://github.com/countercept/chainsaw/wiki/Usage#Hunting)
 - [Output Options](https://github.com/countercept/chainsaw/wiki/Usage#Output-Options)
 
+## Analysis
+
+ - [Shimcache](https://github.com/WithSecureLabs/chainsaw/wiki/Shimcache-Analysis)
+
 ## Chainsaw Rules
 
 ## Contributing
