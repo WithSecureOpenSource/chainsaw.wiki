@@ -54,7 +54,7 @@ Required parameters: `--amcache <Amcache.hve> --tspair`
 
 If the Shimcache `file last modified timestamp` and the `amcache key update timestamp` for a file are near each other (less than `60` seconds), it is highly likely that the entry was inserted to the Shimcache at one of those timestamps. The `amcache key update timestamp` gets interpreted as the Shimcache insertion timestamp in this case.
 
-This technique is not enabled by default since it has a few edge cases where it could produce false timestamps. These cases are covered in the [caveats and edge cases section](#t2-–-shimcache-amcache-near-timestamp-pair-detection-caveats-and-edge-cases).
+This technique is not enabled by default since it has a few edge cases where it could produce false timestamps. These cases are covered in the [caveats and edge cases section](#t2--shimcache-amcache-near-timestamp-pair-detection-caveats-and-edge-cases).
 
 
 ### Technique 3 (T3) – Shimcache Amcache Timestamp Range Matching
